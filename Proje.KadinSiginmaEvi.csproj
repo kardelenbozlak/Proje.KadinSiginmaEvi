@@ -6,10 +6,11 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Proje.KadinSiginmaEviSinif\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Proje.KadinSiginmaEviSinif\Proje.KadinSiginmaEviSinif.csproj" />
+    <ProjectReference Include="Proje.KadinSiginmaEviSinif\Proje.KadinSiginmaEviSinif.csproj" />
   </ItemGroup>
 
 </Project>
