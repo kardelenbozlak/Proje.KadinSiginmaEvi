@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Proje.KadinSiginmaEviSinif/Proje.KadinSiginmaEviSinif.csproj" />
+  <Project Path="Proje.KadinSiginmaEvi.csproj" />
+</Solution>
